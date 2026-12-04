@@ -855,3 +855,7 @@ Actualización automática con fecha Fri Nov  6 09:11:51 AM CST 2026.
 ## 2026-11-20 phpcfdi/sat-catalogos-populate:v4.0.1 
 
 Actualización automática con fecha Fri Nov 20 03:12:40 PM CST 2026.
+
+## 2026-12-04 phpcfdi/sat-catalogos-populate:v4.0.1 
+
+Actualización automática con fecha Fri Dec  4 03:12:10 PM CST 2026.

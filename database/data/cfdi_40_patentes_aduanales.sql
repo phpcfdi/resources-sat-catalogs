@@ -3315,6 +3315,7 @@ INSERT INTO cfdi_40_patentes_aduanales VALUES('6172','2025-06-16','');
 INSERT INTO cfdi_40_patentes_aduanales VALUES('6173','2024-10-16','');
 INSERT INTO cfdi_40_patentes_aduanales VALUES('6176','2025-05-28','');
 INSERT INTO cfdi_40_patentes_aduanales VALUES('6178','2025-11-06','');
+INSERT INTO cfdi_40_patentes_aduanales VALUES('6180','2026-03-06','');
 INSERT INTO cfdi_40_patentes_aduanales VALUES('6181','2026-01-23','');
 INSERT INTO cfdi_40_patentes_aduanales VALUES('7001','2006-10-19','');
 INSERT INTO cfdi_40_patentes_aduanales VALUES('7002','2006-11-08','');

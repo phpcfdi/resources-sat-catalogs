@@ -327,6 +327,7 @@ INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('02','6122',2023,999999,'202
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('02','6122',2024,999999,'2024-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('02','6122',2025,999999,'2025-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('02','6122',2026,999999,'2026-01-01','');
+INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('02','6180',2026,999999,'2026-12-04','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('05','0706',2014,999999,'2017-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('05','0706',2015,999999,'2017-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('05','0706',2016,999999,'2017-01-01','');
@@ -26739,6 +26740,7 @@ INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','1884',2023,999999,'202
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','1884',2024,999999,'2024-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','1884',2025,999999,'2025-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','1884',2026,999999,'2026-01-01','');
+INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','1947',2026,999999,'2026-12-04','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','3040',2008,999999,'2017-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','3101',2007,999999,'2017-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('33','3101',2008,999999,'2017-01-01','');
@@ -41859,6 +41861,7 @@ INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1744',2023,999999,'202
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1744',2024,999999,'2024-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1744',2025,999999,'2025-01-01','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1744',2026,999999,'2026-01-01','');
+INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1749',2026,999999,'2026-12-04','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1754',2021,999999,'2021-03-12','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1754',2022,999999,'2022-01-05','');
 INSERT INTO cfdi_40_numeros_pedimento_aduana VALUES('48','1754',2023,999999,'2023-01-01','');
