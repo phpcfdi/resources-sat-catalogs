@@ -3860,7 +3860,7 @@ INSERT INTO cce_20_fracciones_arancelarias VALUES('3917100599','Los demás','202
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917210301','De polietileno con diámetro hasta de 640 mm (25 pulgadas)','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917210302','De polietileno con diámetro superior a 640 mm (25 pulgadas)','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917210399','Los demás','2024-01-18','','01');
-INSERT INTO cce_20_fracciones_arancelarias VALUES('3917220301','De polipropileno (P.P.), con diámetro hasta de 640 mm (25 pulgadas)','2024-01-18','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3917220301','De polipropileno (P.P.), con diámetro hasta de 640 mm (25 pulgadas)','2024-01-18','2026-11-25','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917220399','Los demás','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917230401','De cloruro de polivinilo (P.V.C.) con diámetro hasta de 640 mm (25 pulgadas) y para condiciones de trabajo iguales o inferiores a las siguientes: presión de 22 kg/cm² (300 lbs/pulg²) y temperatura de 60°C (140°F)','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917230402','De cloruro de polivinilo (P.V.C.) con diámetro superior a 640 mm (25 pulgadas)','2024-01-18','','01');
@@ -3872,7 +3872,7 @@ INSERT INTO cce_20_fracciones_arancelarias VALUES('3917329100','Los demás, sin 
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917330100','Tubería de materias plásticas artificiales, hasta de 20 mm de diámetro exterior, con goteras integradas, para riego agrícola','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917339900','Los demás','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3917399900','Los demás','2024-01-18','','01');
-INSERT INTO cce_20_fracciones_arancelarias VALUES('3917400100','Accesorios','2024-01-18','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3917400100','Accesorios','2024-01-18','2026-11-25','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3918100201','Baldosas (losetas) vinílicas, para recubrimientos en pisos','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3918100299','Los demás','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('3918909100','De los demás plásticos','2024-01-18','','01');
@@ -10282,7 +10282,7 @@ INSERT INTO cce_20_fracciones_arancelarias VALUES('8607999900','Las demás','202
 INSERT INTO cce_20_fracciones_arancelarias VALUES('8608000401','Material fijo de vías férreas o sus partes componentes','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('8608000402','Aparatos de señalización, seguridad, control, mando o sus partes componentes','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('8608000499','Los demás','2024-01-18','','01');
-INSERT INTO cce_20_fracciones_arancelarias VALUES('8609000100','Contenedores (incluidos los contenedores cisterna y los contenedores depósito) especialmente diseñados y equipados para uno o varios medios de transporte','2024-01-18','','06');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('8609000100','Contenedores (incluidos los contenedores cisterna y los contenedores depósito) especialmente diseñados y equipados para uno o varios medios de transporte','2024-01-18','2026-11-25','06');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('8701100100','Tractores de un solo eje','2024-01-18','','06');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('8701210100','Usados','2024-01-18','','06');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('8701219900','Los demás','2024-01-18','','06');
@@ -11246,7 +11246,7 @@ INSERT INTO cce_20_fracciones_arancelarias VALUES('9406909900','Las demás','202
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000100','Triciclos o cochecitos de pedal o palanca','2024-01-18','','06');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000200','Con ruedas, diseñados para que los conduzcan los niños, impulsados por ellos o por otra persona, o accionados por baterías recargables de hasta 12 V, excepto, en ambos casos, lo comprendido en la fracción arancelaria 9503.00.01','2024-01-18','','06');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000400','Muñecas y muñecos que representen solamente seres humanos, incluso vestidos, que contengan mecanismos operados eléctrica o electrónicamente, excepto lo comprendido en la fracción arancelaria 9503.00.05','2024-01-18','','06');
-INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000500','Muñecas y muñecos que representen solamente seres humanos, de longitud inferior o igual a 30 cm, incluso vestidos, articulados o con mecanismos operados eléctrica o electrónicamente','2024-01-18','','06');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000500','Muñecas y muñecos que representen solamente seres humanos, de longitud inferior o igual a 30 cm, incluso vestidos, articulados o con mecanismos operados eléctrica o electrónicamente','2024-01-18','2026-11-25','06');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000700','Trenes eléctricos, incluidos los carriles (rieles), señales y demás accesorios','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000800','Juguetes terapéutico-pedagógicos, reconocibles como diseñados exclusivamente para usos clínicos, para corregir disfunciones psicomotrices o problemas de lento aprendizaje, en instituciones de educación especial o similares','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000900','Modelos reducidos "a escala" para ensamblar, de madera de balsa','2024-01-18','','01');
@@ -11519,4 +11519,15 @@ INSERT INTO cce_20_fracciones_arancelarias VALUES('9901001300','Códigos arancel
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9901001500','Códigos arancelarios no catalogados en la tarifa','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9901001600','Códigos arancelarios no catalogados en la tarifa','2024-01-18','','01');
 INSERT INTO cce_20_fracciones_arancelarias VALUES('9902000100','Códigos arancelarios no catalogados en la tarifa','2024-01-18','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3917220302','De polipropileno (P.P.), con diámetro inferior o igual a 110 mm (4 pulgadas).','2026-11-25','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3917220303','De polipropileno (P.P.), con diámetro superior a 110 mm (4 pulgadas), pero inferior o igual a 640 mm (25 pulgadas).','2026-11-25','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3917220304','De polipropileno cristalino aleatorio resistente a la temperatura.','2026-11-25','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3917400101','De polipropileno (P.P.).','2026-11-25','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3917400199','Los demás.','2026-11-25','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('3920499903','Película rígida metalizada al vacío con recubrimiento de aluminio y laqueada, en rollos, utilizada como insumo para la fabricación de productos de ornato.','2026-11-25','','01');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('8515809103','Para soldar por láser, manuales, de 0 a 3000 watts.','2026-11-25','','06');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('8609000101','Contenedores estándar de 20'' y 40 '' (standard container, carga seca), conforme a la norma ISO 1496-1 : 2013 Serie 1, Parte 1.','2026-11-25','','06');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('8609000199','Los demás.','2026-11-25','','06');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000501','De longitud inferior o igual a 10 cm, encapsulados, para su inserción en productos de chocolatería y/o confitería.','2026-11-25','','06');
+INSERT INTO cce_20_fracciones_arancelarias VALUES('9503000599','Los demás.','2026-11-25','','06');
 COMMIT;
