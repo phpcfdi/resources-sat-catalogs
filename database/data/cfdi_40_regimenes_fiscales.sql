@@ -15,7 +15,7 @@ INSERT INTO cfdi_40_regimenes_fiscales VALUES('616','Sin obligaciones fiscales',
 INSERT INTO cfdi_40_regimenes_fiscales VALUES('620','Sociedades Cooperativas de Producción que optan por diferir sus ingresos','',1,'2022-01-01','');
 INSERT INTO cfdi_40_regimenes_fiscales VALUES('621','Incorporación Fiscal',1,'','2022-01-01','');
 INSERT INTO cfdi_40_regimenes_fiscales VALUES('622','Actividades Agrícolas, Ganaderas, Silvícolas y Pesqueras','',1,'2022-01-01','');
-INSERT INTO cfdi_40_regimenes_fiscales VALUES('623','Opcional para Grupos de Sociedades','',1,'2022-01-01','');
+INSERT INTO cfdi_40_regimenes_fiscales VALUES('623','Opcional para Grupos de Sociedades','',1,'2022-01-01','2027-01-01');
 INSERT INTO cfdi_40_regimenes_fiscales VALUES('624','Coordinados','',1,'2022-01-01','');
 INSERT INTO cfdi_40_regimenes_fiscales VALUES('625','Régimen de las Actividades Empresariales con ingresos a través de Plataformas Tecnológicas',1,'','2022-01-01','');
 INSERT INTO cfdi_40_regimenes_fiscales VALUES('626','Régimen Simplificado de Confianza',1,1,'2022-01-01','');
